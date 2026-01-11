@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "prjClone": {
+      "commandName": "Project",
+      "commandLineArgs": "\"C:\\Users\\51000291\\Documents\\AdobeSDK\\AfterEffectsSDK AE2023\\Examples\\F's PluginsProjects\\CellLineEraser\" \"Test\""
+    }
+  }
+}
